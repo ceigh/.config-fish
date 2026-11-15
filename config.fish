@@ -23,6 +23,7 @@ set -gx HOMEBREW_NO_ASK 1
 set -gx EDITOR nvim
 set -gx LAUNCH_EDITOR launch-editor-nvim
 set -gx NODE_OPTIONS --openssl-legacy-provider
+set -gx NODE_NO_WARNINGS 1
 set -gx SKIP_SIMPLE_GIT_HOOKS 1
 set -gx HUSKY 0
 set -gx DO_NOT_TRACK 1
