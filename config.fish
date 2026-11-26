@@ -27,9 +27,13 @@ set -gx NODE_NO_WARNINGS 1
 set -gx SKIP_SIMPLE_GIT_HOOKS 1
 set -gx HUSKY 0
 set -gx DO_NOT_TRACK 1
+set -gx DISABLE_TELEMETRY 1
+set -gx DISABLE_ERROR_REPORTING 1
+set -gx DISABLE_FEEDBACK_COMMAND 1
 set -gx PRISMA_HIDE_UPDATE_MESSAGE true
 set -gx BROWSERSLIST_IGNORE_OLD_DATA 1
 set -gx DOTENV_QUIET true
+set -gx PI_SKIP_VERSION_CHECK 1
 
 ###########
 # Aliases #
@@ -48,7 +52,6 @@ alias gp="git remote prune origin"
 alias htop="btop"
 alias top="btop"
 alias yarn="yarn --ignore-scripts"
-alias c="claude"
 
 #######
 # SSH #
